@@ -54,15 +54,16 @@ zone_id
 ```
 
 ### OD matrices: 
-Square matrices of daily person trips. The first column holds the origin zone ID, and the
-header row holds destination zone IDs. Values may be fractional; they are rounded to integers
-when read.
-```
-"","1","2","3", ...
-"1",4.2,0.0,1.7, ...
-"2",0.0,12.9,0.4, ...
-"3",1.1,0.3,8.0, ...
-```
+Square, symmetric matrices of daily person trips (the trips from zone i to zone j equal the
+trips from j to i). The first column holds the origin zone ID, and the header row holds
+destination zone IDs. Values may be fractional; they are rounded to integers when read.
+
+| | 1 | 2 | 3 | ... |
+|---|---|---|---|---|
+| **1** | 4.2 | 0.0 | 1.1 | ... |
+| **2** | 0.0 | 12.9 | 0.3 | ... |
+| **3** | 1.1 | 0.3 | 8.0 | ... |
+
 - **HBW** – home-based work trips (HOME↔WORK).
 - **HBO** – home-based other trips (HOME↔OTHER).
 - **NHB** – non-home-based trips (OTHER↔OTHER, WORK↔OTHER, WORK→WORK).
