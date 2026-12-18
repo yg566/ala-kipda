@@ -23,12 +23,7 @@ travel survey, American Community Survey (ACS) data, and the trip-based model's 
 | File | Purpose |
 |---|---|
 | `ala_heuristic.py` | Activity location assignment heuristic (Algorithm 1: Stage 1 work locations, Stage 2 other locations, Stage 3 local search). Command-line script. |
-| `ALA_benchmark.ipynb` | Benchmarks of Sections 3.2–3.3: full ALA formulation and decomposition solved with Gurobi, the heuristic, and random sampling on small instances. Contains its own copy of the heuristic. |
 | `ala_benchmark.py` | Script version of the benchmark notebook. |
-| `TODO: population synthesis script` | IPU population synthesis (Section 2.1). |
-| `TODO: chain expansion script` | Activity-chain assignment and NHTS resampling (Section 2.2). |
-| `TODO: MATSim export script` | Optional conversion of the output to MATSim plans. |
-
 ---
 
 ## Data used for the KIPDA case study
