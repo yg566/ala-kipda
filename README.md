@@ -53,7 +53,7 @@ zone_id
 3
 ```
 
-### OD matrices: `HBW_matrix_calibrated.csv`, `HBO_matrix_calibrated.csv`, `NHB_matrix_calibrated.csv`
+### OD matrices: 
 Square matrices of daily person trips. The first column holds the origin zone ID, and the
 header row holds destination zone IDs. Values may be fractional; they are rounded to integers
 when read.
@@ -80,9 +80,9 @@ home_taz,candidate_zone
 For KIPDA, zones have on average 915 candidates (range 95–1,010).
 The KIPDA zone list and candidate file are included in `data/` (`zone_ids.csv`,
 `candidate_zones.csv`); the OD matrices and the synthetic population are not.
-TODO: state the distance threshold and the network used to build this file.
+Candidate zones are all zones within 20 miles of the origin zone.
 
-### Synthetic population (`.rds`, `.csv`, or `.pkl`)
+### Synthetic population
 One row per person with at least these columns:
 
 | Column | Example |
@@ -110,7 +110,7 @@ Chains that neither start nor end at HOME are also removed before assignment.
 
 ## Running the heuristic
 
-Requirements: Python 3.10 or later, with `numpy`, `pandas`, `numba`, and `pyreadr` (for `.rds` input).
+Requirements: Python 3.10 or later, with `numpy`, `pandas`, `numba`, and `pyreadr`.
 ```
 pip install numpy pandas numba pyreadr
 ```
@@ -196,11 +196,3 @@ Things to check for a new region:
 - Very small candidate lists can leave activities with no feasible zone.
 
 ---
-
-## Citation
-
-TODO: add the paper reference and DOI once available.
-
-## License
-
-TODO: choose a license (for example MIT or BSD-3-Clause).
