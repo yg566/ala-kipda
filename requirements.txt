@@ -1,0 +1,6 @@
+numpy
+pandas
+numba
+pyreadr
+matplotlib
+gurobipy   # only for the benchmarks; needs a full (e.g., academic) Gurobi license
