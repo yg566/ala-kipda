@@ -26,15 +26,14 @@ travel survey, American Community Survey (ACS) data, and the trip-based model's 
 | `ala_benchmark.py` | Script version of the benchmark notebook. |
 ---
 
-## Data used for the KIPDA case study
-
 | Data | Role | Access |
 |---|---|---|
 | 2001 KIPDA Regional Household Travel Survey | IPU seed households; source of activity chains | Open. Transportation Secure Data Center (NREL), https://doi.org/10.15483/1924735. Also archived at ICPSR (study 34720), https://doi.org/10.3886/ICPSR34720.v1 |
 | American Community Survey 2019 5-year estimates | IPU control totals (income, household size, vehicles, housing type, age, sex, employment) for the five counties | Open. https://data.census.gov, or the API at https://api.census.gov/data/2019/acs/acs5 |
 | 2017 National Household Travel Survey (NHTS) | Target distribution of activity-chain lengths by employment status, age group, and sex | Open. https://nhts.ornl.gov |
 | KIPDA trip-based model OD matrices (HBW, HBO, NHB) | Targets for the location assignment | **Not open.** Provided by KIPDA for this study; request from the MPO. |
-| KIPDA TAZ system (1,030 zones) and candidate-zone lists | Zone index and allowed zone pairs | TAZ shapefile from KIPDA. Candidate lists derived from the network distance threshold (see below). |
+| KIPDA TAZ system (1,030 zones) and candidate-zone lists | Zone index and allowed zone pairs | TAZ shapefile from KIPDA. Candidate lists derived from the network distance threshold (see below). The zone list and candidate pairs are included in `data/`. |
+| Synthetic population with activity chains (`synthetic_resampled.rds`) | Input to the location assignment (1,111,327 persons) | **Not open.** Available from the authors on request. |
 
 Study area: Clark and Floyd counties (Indiana) and Bullitt, Jefferson, and Oldham counties
 (Kentucky).
